@@ -87,3 +87,23 @@ Add a DecalProperty.
 | Argument | Type          | Description           |
 |----------|---------------|-----------------------|
 | value    | DecalProperty | DecalProperty to add. |
+
+# DecalPooler
+
+## Get/Set
+
+| Variable  | Access  | Type             | Notes               |
+|-----------|---------|------------------|---------------------|
+| Instance  | Get     | DecalPooler      | Singleton instance. |
+
+## Public Methods
+
+### TryGetInstance
+_return bool_
+
+Try to get a Decal instance from pools.
+
+| Argument  | Type            | Description                      |
+|-----------|-----------------|----------------------------------|
+| decalData | ScriptableDecal | DecalData to get an instance of. |
+| decal     | out Decal       | Decal instance out.              |
