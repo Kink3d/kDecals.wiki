@@ -6,13 +6,14 @@
 The following pages detail the Scripting API for kDecals. For information on defining custom Decals see [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions).
 
 ## Contents
-- [Decal](https://github.com/Kink3d/SimpleDecals/wiki/Decal)
-- [DecalDefinition](https://github.com/Kink3d/SimpleDecals/wiki/DecalDefinition)
-- [DecalDefinitionContext](https://github.com/Kink3d/SimpleDecals/wiki/DecalDefinitionContext)
-- [DecalPooler](https://github.com/Kink3d/SimpleDecals/wiki/DecalPooler)
-- [SerializableDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/SerializableDecalProperty)
-- [DecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/DecalProperty)
-- [TextureDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/TextureDecalProperty)
-- [ColorDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/ColorDecalProperty)
-- [FloatDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/FloatDecalProperty)
-- [VectorDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/VectorDecalProperty)
+- Runtime
+   - [Decal](https://github.com/Kink3d/SimpleDecals/wiki/Decal)
+   - [DecalDefinition](https://github.com/Kink3d/SimpleDecals/wiki/DecalDefinition)
+   - [DecalDefinitionContext](https://github.com/Kink3d/SimpleDecals/wiki/DecalDefinitionContext)
+   - [DecalPooler](https://github.com/Kink3d/SimpleDecals/wiki/DecalPooler)
+   - [SerializableDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/SerializableDecalProperty)
+   - [DecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/DecalProperty)
+   - [TextureDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/TextureDecalProperty)
+   - [ColorDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/ColorDecalProperty)
+   - [FloatDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/FloatDecalProperty)
+   - [VectorDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/VectorDecalProperty)
