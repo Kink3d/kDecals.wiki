@@ -55,3 +55,16 @@ Sets a full Decal transform (using a direction vector for rotation).
 | directionWS     | Vector3 | World space direction/normal vector to use for Decal rotation. |
 | scaleWS         | Vector3 | Decal scale in World space.                                    |
 | randomRotationZ | Vector3 | If true Decal will be randomly rotated on its local Z axis.    |
+
+# DecalDefinition
+
+## Public Abstract Methods
+
+### DefineDecal
+_return void_
+
+Define the Decal.
+
+| Argument | Type                   | Description                                 |
+|----------|------------------------|---------------------------------------------|
+| context  | DecalDefinitionContext | Context for setting DecalDefinition values. |
