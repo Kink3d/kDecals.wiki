@@ -14,7 +14,7 @@ kDecals is a system for definition and placement of forward projector Decals in 
 - UnityPackage, test cases and demo scene included. 
 
 ## Contents
-- [Getting started](https://github.com/Kink3d/SimpleDecals/wiki/Getting-Started.md)
-- [Scripting API](https://github.com/Kink3d/SimpleDecals/wiki/Scripting-API.md)
-- [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions.md)
-- [How it works](https://github.com/Kink3d/SimpleDecals/wiki/How-It-Works.md)
+- [Getting started](https://github.com/Kink3d/SimpleDecals/wiki/Getting-Started)
+- [Scripting API](https://github.com/Kink3d/SimpleDecals/wiki/Scripting-API)
+- [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions)
+- [How it works](https://github.com/Kink3d/SimpleDecals/wiki/How-It-Works)
