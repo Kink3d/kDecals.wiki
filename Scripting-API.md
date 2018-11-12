@@ -68,3 +68,22 @@ Define the Decal.
 | Argument | Type                   | Description                                 |
 |----------|------------------------|---------------------------------------------|
 | context  | DecalDefinitionContext | Context for setting DecalDefinition values. |
+
+# DecalDefinitionContext
+
+## Get/Set
+
+| Variable | Access  | Type    | Notes                                   |
+|----------|---------|---------|-----------------------------------------|
+| shader   | Get/Set | string  | Path to shader for the DecalDefinition. |
+
+## Public Methods
+
+### AddDecalProperty
+_return void_
+
+Add a DecalProperty.
+
+| Argument | Type          | Description           |
+|----------|---------------|-----------------------|
+| value    | DecalProperty | DecalProperty to add. |
