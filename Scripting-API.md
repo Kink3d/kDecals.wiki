@@ -1,5 +1,7 @@
 # Decal
 
+The main **Monobehaviour** component for a Decal instance. See [Getting started](https://github.com/Kink3d/SimpleDecals/wiki/Getting-Started) for more information.
+
 ## Get/Set
 
 | Variable  | Access  | Type             | Notes                                            |
@@ -58,6 +60,8 @@ Sets a full Decal transform (using a direction vector for rotation).
 
 # DecalDefinition
 
+Base class for defining a **DecalDefinition**. See [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions) for more information.
+
 ## Public Abstract Methods
 
 ### DefineDecal
@@ -70,6 +74,8 @@ Define the Decal.
 | context  | DecalDefinitionContext | Context for setting DecalDefinition values. |
 
 # DecalDefinitionContext
+
+The context class supplied to `DecalDefinition` for use when defining a shader reference and list of `DecalProperty`.
 
 ## Get/Set
 
@@ -90,6 +96,8 @@ Add a DecalProperty.
 
 # DecalPooler
 
+A **MonoBehaviour** class for pooling of Decals created at runtime. See [Getting started](https://github.com/Kink3d/SimpleDecals/wiki/Getting-Started) for more information.
+
 ## Get/Set
 
 | Variable  | Access  | Type             | Notes               |
@@ -107,3 +115,89 @@ Try to get a Decal instance from pools.
 |-----------|-----------------|----------------------------------|
 | decalData | ScriptableDecal | DecalData to get an instance of. |
 | decal     | out Decal       | Decal instance out.              |
+
+# SerializableDecalProperty
+
+A serializable version of `DecalProperty` that avoids polymorphism. An array of `SerializableDecalProperty` is how properties are stored on a **ScriptableDecal**.
+
+## Fields
+
+| Variable      | Access | Type         | Notes                                      |
+|---------------|--------|--------------|--------------------------------------------|
+| displayName   | public | string       | Name to use on ScriptableDecal UI.         |
+| referenceName | public | string       | Name of Shader property.                   |
+| type          | public | PropertyType | Type to serialize property to.             |
+| textureValue  | public | Texture2D    | value for use with `TextureDecalProperty`. |
+| colorValue    | public | Color        | value for use with `ColorDecalProperty`.   |
+| floatValue    | public | float        | value for use with `FloatDecalProperty`.   |
+| vectorValue   | public | Vector4      | value for use with `VectorDecalProperty`.  |
+
+## Public Methods
+
+### SetProperty
+_return void_
+
+Set the SerializedDecalProperty on a Material.
+
+| Argument | Type     | Description                                     |
+|----------|----------|-------------------------------------------------|
+| material | Material | Material to set the SerializedDecalProperty on. |
+
+# DecalProperty
+
+Base class for defining non-serialized properties for Decals. Subclasses of this are used when defining properties for a **DecalDefinition**. See [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions) for more information.
+
+## Fields
+
+| Variable      | Access | Type   | Notes                              |
+|---------------|--------|--------|------------------------------------|
+| displayName   | public | string | Name to use on ScriptableDecal UI. |
+| referenceName | public | string | Name of Shader property.           |
+
+# TextureDecalProperty
+
+Defines a `DecalProperty` of **Texture** type. Used when defining properties for a **DecalDefinition**. See [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions) for more information.
+
+## Fields
+
+| Variable      | Access | Type      | Notes                               |
+|---------------|--------|-----------|-------------------------------------|
+| displayName   | public | string    | Name to use on ScriptableDecal UI.  |
+| referenceName | public | string    | Name of Shader property.            |
+| value         | public | Texture2D | Texture reference.                  |
+
+# ColorDecalProperty
+
+Defines a `DecalProperty` of **Color** type. Used when defining properties for a **DecalDefinition**. See [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions) for more information.
+
+## Fields
+
+| Variable      | Access | Type      | Notes                               |
+|---------------|--------|-----------|-------------------------------------|
+| displayName   | public | string    | Name to use on ScriptableDecal UI.  |
+| referenceName | public | string    | Name of Shader property.            |
+| value         | public | Texture2D | Texture reference.                  |
+
+# FloatDecalProperty
+
+Defines a `DecalProperty` of **float** type. Used when defining properties for a **DecalDefinition**. See [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions) for more information.
+
+## Fields
+
+| Variable      | Access | Type   | Notes                               |
+|---------------|--------|--------|-------------------------------------|
+| displayName   | public | string | Name to use on ScriptableDecal UI.  |
+| referenceName | public | string | Name of Shader property.            |
+| value         | public | float  | float reference.                    |
+
+# VectorDecalProperty
+
+Defines a `DecalProperty` of **Vector** type. Used when defining properties for a **DecalDefinition**. See [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions) for more information.
+
+## Fields
+
+| Variable      | Access | Type    | Notes                               |
+|---------------|--------|---------|-------------------------------------|
+| displayName   | public | string  | Name to use on ScriptableDecal UI.  |
+| referenceName | public | string  | Name of Shader property.            |
+| value         | public | Vector4 | Vector4 reference.                  |
