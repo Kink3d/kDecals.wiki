@@ -8,7 +8,7 @@ The page will explain how to get started with kDecals for your project. First, c
 
 _Placing Decals in Editor._
 
-To Place Decals in the Editor either use the **Create** menu in the **Hierarchy** and select `kTools/Decal` or use the **Add Component** menu to add the `Decal` component via `kTools/Decal`.
+To Place Decals in the Editor either use the **Create** menu in the **Hierarchy** and select `kTools/Decal` or use the **Add Component** menu to add the **Decal** component via `kTools/Decal`.
 
 Decals can be positioned and scaled using the objects transform like any other **GameObject**. However, after positioning, you may need to update the Decal's projection. To do this use the three tool buttons on the Decal component's inspector. See _**The Decal component**_ below.
 
@@ -30,7 +30,7 @@ The Decal component defines a Decal instance. It handles the Decal's transform a
 
 ### Properties
 
-**Definition** - Defines the `ScriptableDecal` to use for this Decal. This defines how the Decal will be rendered. For more information see the _**ScriptableDecal**_ section below.
+**Definition** - Defines the **ScriptableDecal** to use for this Decal. This defines how the Decal will be rendered. For more information see the _**ScriptableDecal**_ section below.
 
 ### Tools
 
@@ -50,7 +50,7 @@ The **ScriptableDecal** defines a decal that you can then make instances of in t
 
 ### Common
 
-**Definition** - Selects the `DecalDefinition` to use for this **ScriptableDecal**. This defines the shader and properties for this **ScriptableDecal**. You can choose between a range of supplied `DecalDefinitions` or create your own. For more information see [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions).
+**Definition** - Selects the **DecalDefinition** to use for this **ScriptableDecal**. This defines the shader and properties for this **ScriptableDecal**. You can choose between a range of supplied **DecalDefinitions** or create your own. For more information see [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions).
 
 ### Pooling
 
@@ -58,7 +58,7 @@ The **ScriptableDecal** defines a decal that you can then make instances of in t
 
 ### Properties
 
-Properties are defined by the selected `DecalDefinition`. They can contain any number of textures, colors, floats and vectors. Values assigned to these properties are send to the Decal's shader to be used in rendering.
+Properties are defined by the selected **DecalDefinition**. They can contain any number of textures, colors, floats and vectors. Values assigned to these properties are send to the Decal's shader to be used in rendering.
 
 ## Decal pooling
 
@@ -66,4 +66,4 @@ Properties are defined by the selected `DecalDefinition`. They can contain any n
 
 _And example of Decal pooling._
 
-Decal pooling is handled automatically when Decals are created at runtime with the `usePooling` parameter set to true. A `DecalPooler` will be created in the scene (if there is none already) and a `DecalPool` will be created of the `ScriptableDecal` type requested through the API. The number of Decal instances created within the pool will be equal to the `Max Instances` parameter on the **ScriptableDecal**. They will be disabled until an instance is requested by the API.
+Decal pooling is handled automatically when Decals are created at runtime with the `usePooling` parameter set to true. A **DecalPooler** will be created in the scene (if there is none already) and a **DecalPool** will be created of the **ScriptableDecal** type requested through the API. The number of Decal instances created within the pool will be equal to the **Max Instances** parameter on the **ScriptableDecal**. They will be disabled until an instance is requested by the API.
