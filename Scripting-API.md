@@ -17,3 +17,5 @@ The following pages detail the Scripting API for kDecals. For information on def
    - [ColorDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/ColorDecalProperty)
    - [FloatDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/FloatDecalProperty)
    - [VectorDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/VectorDecalProperty)
+- Shader Library
+   - DecalInput
