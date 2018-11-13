@@ -43,7 +43,7 @@ Varyings sent between vertex and fragment shaders. Varyings used for lighting ar
 | ambientOrLightmapUV | half4     | SH probe value or Lightmap UV.  |
 | fogCoord            | float4    | Fog coordinates.                |
 
-### AttributesDecal
+### DecalData
 
 Data structure required for sampling Decals using the `SampleDecal` function.
 
