@@ -3,6 +3,8 @@
 
 An HLSL include file used for accessing base level Decal rendering. Automatically included from [DecalInputUnlit](https://github.com/Kink3d/SimpleDecals/wiki/DecalInputUnlit) and [DecalInputLit](https://github.com/Kink3d/SimpleDecals/wiki/DecalInputLit).
 
+For more information on creating custom DecalDefinitions see [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions).
+
 ## Uniforms
 
 | Variable              | Type             | Notes                              |
