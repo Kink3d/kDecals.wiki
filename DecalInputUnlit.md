@@ -1,7 +1,7 @@
 #### BACK > [Scripting API](https://github.com/Kink3d/SimpleDecals/wiki/Scripting-API)
 ---
 
-An HLSL include file used for defining prerequisites needed for rendering Unlit Decals.
+An HLSL include file used for defining prerequisites needed for rendering Unlit Decals. Automatically includes `DecalInput.hlsl`.
 
 For more information on writing custom DecalDefinitions see [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions).
 
