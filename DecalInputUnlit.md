@@ -3,6 +3,8 @@
 
 An HLSL include file used for defining prerequisites needed for rendering Unlit Decals.
 
+[Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions)
+
 ## Uniforms
 
 | Variable              | Type             | Notes                              |
