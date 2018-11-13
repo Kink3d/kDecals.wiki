@@ -12,6 +12,7 @@
    - [DecalPooler](https://github.com/Kink3d/SimpleDecals/wiki/DecalPooler)
    - [SerializableDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/SerializableDecalProperty)
    - [DecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/DecalProperty)
+   - [KeywordDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/KeywordDecalProperty)
    - [TextureDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/TextureDecalProperty)
    - [ColorDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/ColorDecalProperty)
    - [FloatDecalProperty](https://github.com/Kink3d/SimpleDecals/wiki/FloatDecalProperty)
