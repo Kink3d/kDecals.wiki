@@ -9,4 +9,4 @@ Defines a `DecalProperty` of **float** type. Used when defining properties for a
 |---------------|--------|--------|-------------------------------------|
 | displayName   | public | string | Name to use on ScriptableDecal UI.  |
 | referenceName | public | string | Name of Shader property.            |
-| value         | public | float  | float reference.                    |
+| value         | public | float  | Default float value.                |
