@@ -20,4 +20,9 @@
    - [DecalSystem](https://github.com/Kink3d/SimpleDecals/wiki/DecalSystem)
    - [DecalUtil](https://github.com/Kink3d/SimpleDecals/wiki/DecalUtil)
    - [ScriptableDecal](https://github.com/Kink3d/SimpleDecals/wiki/ScriptableDecal)
+   - [DecalInput](https://github.com/Kink3d/SimpleDecals/wiki/DecalInput)
+   - [DecalInputUnlit](https://github.com/Kink3d/SimpleDecals/wiki/DecalInputUnlit)
+   - [DecalInputLit](https://github.com/Kink3d/SimpleDecals/wiki/DecalInputLit)
+   - [DecalPassUnlit](https://github.com/Kink3d/SimpleDecals/wiki/DecalPassUnlit)
+   - [DecalPassLit](https://github.com/Kink3d/SimpleDecals/wiki/DecalPassLit)
    - DecalInput
