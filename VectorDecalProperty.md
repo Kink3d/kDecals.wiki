@@ -9,4 +9,4 @@ Defines a `DecalProperty` of **Vector** type. Used when defining properties for 
 |---------------|--------|---------|-------------------------------------|
 | displayName   | public | string  | Name to use on ScriptableDecal UI.  |
 | referenceName | public | string  | Name of Shader property.            |
-| value         | public | Vector4 | Vector4 reference.                  |
+| value         | public | Vector4 | Default Vector4 value.              |
