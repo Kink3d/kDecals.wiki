@@ -9,4 +9,4 @@ Defines a `DecalProperty` of **Texture** type. Used when defining properties for
 |---------------|--------|-----------|-------------------------------------|
 | displayName   | public | string    | Name to use on ScriptableDecal UI.  |
 | referenceName | public | string    | Name of Shader property.            |
-| value         | public | Texture2D | Texture reference.                  |
+| value         | public | Texture2D | Default Texture reference.          |
