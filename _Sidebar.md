@@ -25,4 +25,3 @@
    - [DecalInputLit](https://github.com/Kink3d/SimpleDecals/wiki/DecalInputLit)
    - [DecalPassUnlit](https://github.com/Kink3d/SimpleDecals/wiki/DecalPassUnlit)
    - [DecalPassLit](https://github.com/Kink3d/SimpleDecals/wiki/DecalPassLit)
-   - DecalInput
