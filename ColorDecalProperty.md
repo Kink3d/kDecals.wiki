@@ -9,4 +9,4 @@ Defines a `DecalProperty` of **Color** type. Used when defining properties for a
 |---------------|--------|-----------|-------------------------------------|
 | displayName   | public | string    | Name to use on ScriptableDecal UI.  |
 | referenceName | public | string    | Name of Shader property.            |
-| value         | public | Texture2D | Texture reference.                  |
+| value         | public | Texture2D | Default color value                 |
