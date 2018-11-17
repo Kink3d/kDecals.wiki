@@ -7,7 +7,7 @@ This page aims to trach you how to create custom **Decal Definitions** for use y
 
 ## C# Decal Definition
 
-To define a Decal in C# you must create a class that inherits from `DecalDefinition`. To acess this add a `using` directive for `kTools.Decals`. This class now requires overriding the abstract method `DefineDecal`, which takes an `out DecalDefinitionContext` argument `context`. This context is how you supply a shader reference and list of properties to the Decal. Create a new `DecalDefinitionContext` within the method and set the variable `shader` to the shader path you are going to use later.
+To define a Decal in C# you must create a class that inherits from `DecalDefinition`. To acess this add a `using` directive for `kTools.Decals`. You must also apply the `DecalDefinition` attribute. This attribute defines the local of the **Decal Definition** in the **Definition** menu on a **Scriptable Decal**. Your class now requires overriding the abstract method `DefineDecal`, which takes an `out DecalDefinitionContext` argument `context`. This context is how you supply a shader reference and list of properties to the Decal. Create a new `DecalDefinitionContext` within the method and set the variable `shader` to the shader path you are going to use later.
 
 ![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/WritingCustomDecalDefinitions00.PNG?raw=true)
 _Your script should now look like this._
