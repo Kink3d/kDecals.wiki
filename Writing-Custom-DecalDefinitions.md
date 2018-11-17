@@ -60,3 +60,5 @@ For convenience when sampling textures for Decals you can use the `SampleDecal` 
 
 ![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/WritingCustomDecalDefinitions05.PNG?raw=true)
 _An example of a finished Decal shader._
+
+With both the C# script and shader defined, your **Decal Definition** should now show up in the **Definition** list on a **Scriptable Decal**.
