@@ -1,5 +1,5 @@
 # kDecals
-### A forward projector Decal system for Unity
+### A forward projector Decal system for Unity.
 
 ![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/Home00.PNG?raw=true)
 *An example of PBR Decals in a scene.*
