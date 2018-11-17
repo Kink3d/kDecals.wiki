@@ -24,6 +24,7 @@ To place Decals at runtime use the API entry points in `DecalSystem`. This API a
 ## The Decal component
 
 ![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted02.PNG?raw=true)
+
 _Decal component._
 
 The Decal component defines a Decal instance. It handles the Decal's transform and updates its renderer. It also contains useful placement tools described below. 
@@ -43,6 +44,7 @@ The Decal component defines a Decal instance. It handles the Decal's transform a
 ## ScriptableDecal
 
 ![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted03.PNG?raw=true)
+
 _And example ScriptableDecal._
 
 The **ScriptableDecal** defines a decal that you can then make instances of in the scene. It defines a shader and set of properties used when rendering Decals using this **ScriptableDecal**. It also provides pooling properties.
