@@ -7,8 +7,7 @@ The page will explain how to get started with kDecals for your project. First, c
 
 ## Placing Decals in Editor
 
-`Image here`
-
+![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted00.PNG?raw=true)
 _Placing Decals in Editor._
 
 To Place Decals in the Editor either use the **Create** menu in the **Hierarchy** and select `kTools/Decal` or use the **Add Component** menu to add the **Decal** component via `kTools/Decal`.
@@ -17,16 +16,14 @@ Decals can be positioned and scaled using the objects transform like any other *
 
 ## Placing Decals at runtime
 
-`Image here`
-
+![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted01.PNG?raw=true)
 _Placing Decals at runtime._
 
 To place Decals at runtime use the API entry points in `DecalSystem`. This API allows you to create Decals manually, defining your own projection and pooling or simply use the supplied automatic methods. For more information see [Scripting API](https://github.com/Kink3d/SimpleDecals/wiki/Scripting-API).
 
 ## The Decal component
 
-`Image here`
-
+![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted02.PNG?raw=true)
 _Decal component._
 
 The Decal component defines a Decal instance. It handles the Decal's transform and updates its renderer. It also contains useful placement tools described below. 
@@ -45,8 +42,7 @@ The Decal component defines a Decal instance. It handles the Decal's transform a
 
 ## ScriptableDecal
 
-`Image here`
-
+![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted03.PNG?raw=true)
 _And example ScriptableDecal._
 
 The **ScriptableDecal** defines a decal that you can then make instances of in the scene. It defines a shader and set of properties used when rendering Decals using this **ScriptableDecal**. It also provides pooling properties.
@@ -65,8 +61,7 @@ Properties are defined by the selected **DecalDefinition**. They can contain any
 
 ## Decal pooling
 
-`Image here`
-
+![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted04.PNG?raw=true)
 _And example of Decal pooling._
 
 Decal pooling is handled automatically when Decals are created at runtime with the `usePooling` parameter set to true. A **DecalPooler** will be created in the scene (if there is none already) and a **DecalPool** will be created of the **ScriptableDecal** type requested through the API. The number of Decal instances created within the pool will be equal to the **Max Instances** parameter on the **ScriptableDecal**. They will be disabled until an instance is requested by the API.
