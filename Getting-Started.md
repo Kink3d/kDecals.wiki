@@ -3,7 +3,7 @@
 
 ## Welcome to kDecals!
 
-The page will explain how to get started with kDecals for your project. First, clone or download a zip of this repository. Then you can either copy the `kDecals` and `Gizmos` folders into your project directory, or simply import `kDecals.unitypackage` directly into your project.
+The page will explain how to get started with kDecals for your project. First, clone or download a zip of this repository. Then you can either copy the `kDecals` and `Gizmos` folders into your project directory, or simply import `kDecals.unitypackage` directly into your project. You can also get the unitypackage for a given version directly from the releases tab here on Github.
 
 ## Placing Decals in Editor
 
