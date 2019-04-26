@@ -3,7 +3,7 @@
 
 ## Introduction
 
-This page aims to trach you how to create custom **Decal Definitions** for use your your problem. A **Decal Definition** defines the properties and rendering behaviour of a Decal. Creating a new **Decal Definition** requires creating a C# script (the definition) and a shader for performing rendering.
+This page aims to teach you how to create custom **Decal Definitions** for use in your project. A **Decal Definition** defines the properties and rendering behaviour of a Decal. Creating a new **Decal Definition** requires creating a C# script (the definition) and a shader for performing rendering.
 
 ## C# Decal Definition
 
