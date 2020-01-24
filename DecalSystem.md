@@ -1,65 +1,67 @@
-#### BACK > [Scripting API](https://github.com/Kink3d/SimpleDecals/wiki/Scripting-API)
+#### BACK > [Scripting API](https://github.com/Kink3d/kDecals/wiki/Scripting-API)
 ---
 
-Static Decal generator class. This is the entry point for creating Decal instances at runtime. See [Getting started](https://github.com/Kink3d/SimpleDecals/wiki/Getting-Started) for more information.
+The main static class for kDecals. This class defines all the API required for creating and managing decals.
+
+## Public Properties
+
+**decals** (List Decal [get]) - All currently active Decals.
 
 ## Public Methods
 
-### GetDecal
-_return Decal_
+### HasDecalPool
+_return bool_
 
-Get a Decal instance.
+Tests for existing Pool of type T with given key.
 
-| Argument    | Type            | Description                                                    |
-|-------------|-----------------|----------------------------------------------------------------|
-| positionWS  | Vector3         | Decal position in World space.                                 |
-| directionWS | Vector3         | World space direction/normal vector to use for Decal rotation. |
-| decalData   | ScriptableDecal | DecalData to set.                                              |
-| usePooling  | bool            | If true the Decal will be taken from a DecalPooler instance.   |
+| Argument        | Type      | Description                                                    |
+|-----------------|-----------|----------------------------------------------------------------|
+| decalData       | DecalData | Tests whether Pool exists for DecalData.                       |
 
-### GetDecal
-_return Decal_
+### CreateDecalPool
+_return void_
 
-Get a Decal instance.
+Create Pool for Decals using DecalData as key.
 
-| Argument    | Type            | Description                                                    |
-|-------------|-----------------|----------------------------------------------------------------|
-| positionWS  | Vector3         | Decal position in World space.                                 |
-| directionWS | Vector3         | World space direction/normal vector to use for Decal rotation. |
-| scaleWS     | Vector3         | Decal scale in World space.                                    |
-| decalData   | ScriptableDecal | DecalData to set.                                              |
-| usePooling  | bool            | If true the Decal will be taken from a DecalPooler instance.   |
+| Argument        | Type      | Description                                                    |
+|-----------------|-----------|----------------------------------------------------------------|
+| decalData       | DecalData | DecalData to create Decals from.                               |
 
-### GetDecal
-_return Decal_
+### DestroyDecalPool
+_return void_
 
-Get a Decal instance.
+Destroy Pool of Decals.
 
-| Argument    | Type            | Description                                                    |
-|-------------|-----------------|----------------------------------------------------------------|
-| positionWS  | Vector3         | Decal position in World space.                                 |
-| rotationWS  | Vector3         | Decal rotation in World space.                                 |
-| decalData   | ScriptableDecal | DecalData to set.                                              |
-| usePooling  | bool            | If true the Decal will be taken from a DecalPooler instance.   |
+| Argument        | Type      | Description                                                    |
+|-----------------|-----------|----------------------------------------------------------------|
+| decalData       | DecalData | Key for Pool to destroy.                                       |
 
 ### GetDecal
 _return Decal_
 
-Get a Decal instance.
+Get new Decal and set Transform. If Pooling is enabled on DecalData, Decal will be taken from Pool.
 
-| Argument    | Type            | Description                                                    |
-|-------------|-----------------|----------------------------------------------------------------|
-| positionWS  | Vector3         | Decal position in World space.                                 |
-| rotationWS  | Vector3         | Decal rotation in World space.                                 |
-| scaleWS     | Vector3         | Decal scale in World space.                                    |
-| decalData   | ScriptableDecal | DecalData to set.                                              |
-| usePooling  | bool            | If true the Decal will be taken from a DecalPooler instance.   |
+| Argument        | Type      | Description                                                    |
+|-----------------|-----------|----------------------------------------------------------------|
+| decalData       | DecalData | DecalData to create Decal from.                                |
+| position        | Vector3   | World space position for Decal.                                |
+| direction       | Vector3   | World space forward direction for Decal.                       |
+| scale           | Vector2   | Local space scale for Decal.                                   |
 
-### CreateDecalDirect
+### GetDecal
 _return Decal_
 
-Create a new Decal directly. Does not handle Transform or Renderer setup.
+Get new Decal. If Pooling is enabled on DecalData, Decal will be taken from Pool.
 
-| Argument    | Type            | Description                                                    |
-|-------------|-----------------|----------------------------------------------------------------|
-| decalData   | ScriptableDecal | DecalData to set.                                              |
+| Argument        | Type      | Description                                                    |
+|-----------------|-----------|----------------------------------------------------------------|
+| decalData       | DecalData | DecalData to create Decal from.                                |
+
+### RemoveDecal
+_return void_
+
+Remove existing Decal. If Pooling is enabled on DecalData, Decal will be returned to Pool.
+
+| Argument        | Type      | Description                                                    |
+|-----------------|-----------|----------------------------------------------------------------|
+| decal           | Decal     | Decal to remove.                                               |

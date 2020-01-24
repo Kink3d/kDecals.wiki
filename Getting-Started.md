@@ -3,67 +3,78 @@
 
 ## Welcome to kDecals!
 
-The page will explain how to get started with kDecals for your project. First, clone or download a zip of this repository. Then you can either copy the `kDecals` and `Gizmos` folders into your project directory, or simply import `kDecals.unitypackage` directly into your project. You can also get the unitypackage for a given version directly from the releases tab here on Github.
+This page explains how to get started using kDecals in your project.
+
+## Installing kDecals
+
+kDecals is a package. Using this tool requires manual modification of your project's package manifest.
+- Open your project manifest file (`MyProject/Packages/manifest.json`).
+- Add `"com.kink3d.decals": "https://github.com/Kink3d/kDecals.git"` to the `dependencies` list.
+- kDecals has a dependency on [kPooling](https://github.com/Kink3d/kPooling). Add `"com.kink3d.pooling": "https://github.com/Kink3d/kPooling.git"` to the `dependencies` list.
+- Open or focus on Unity Editor to resolve packages.
+
+## Setting up kDecals
+
+![alt text](https://github.com/Kink3d/kDecals/wiki/Images/GettingStarted00.png?raw=true)
+_Adding the DecalRendererFeature._
+
+kDecals uses the Universal Render Pipeline's `ScriptableRenderFeature` system for rendering. To start using kDecals add a `DecalRendererFeature` to the active Universal Render Pipeline Renderer.
 
 ## Placing Decals in Editor
 
-![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted00.PNG?raw=true)
+![alt text](https://github.com/Kink3d/kDecals/wiki/Images/GettingStarted01.png?raw=true)
 _Placing Decals in Editor._
 
-To Place Decals in the Editor either use the **Create** menu in the **Hierarchy** and select `kTools/Decal` or use the **Add Component** menu to add the **Decal** component via `kTools/Decal`.
+To Place decals in the Editor either use the **Create** menu in the **Hierarchy** and select `kTools/Decal` or use the **Add Component** menu to add the **Decal** component via `kTools/Decal`.
 
-Decals can be positioned and scaled using the objects transform like any other **GameObject**. However, after positioning, you may need to update the Decal's projection. To do this use the three tool buttons on the Decal component's inspector. See _**The Decal component**_ below.
+Decals can be positioned and scaled using the objects transform like any other **GameObject**. However, the **Transform** scale Z component is controlled by the **Depth** value of the decal's **DecalData**.
 
 ## Placing Decals at runtime
 
-![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted01.PNG?raw=true)
+![alt text](https://github.com/Kink3d/kDecals/wiki/Images/GettingStarted02.png?raw=true)
 _Placing Decals at runtime._
 
-To place Decals at runtime use the API entry points in `DecalSystem`. This API allows you to create Decals manually, defining your own projection and pooling or simply use the supplied automatic methods. For more information see [Scripting API](https://github.com/Kink3d/SimpleDecals/wiki/Scripting-API).
+To place decals at runtime use the API entry points in `DecalSystem`. For more information see [Scripting API](https://github.com/Kink3d/kDecals/wiki/Scripting-API).
 
-## The Decal component
+## Decal
 
-![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted02.PNG?raw=true)
+![alt text](https://github.com/Kink3d/kDecals/wiki/Images/GettingStarted03.png?raw=true)
 
 _Decal component._
 
-The Decal component defines a Decal instance. It handles the Decal's transform and updates its renderer. It also contains useful placement tools described below. 
+The **Decal** component defines a decal instance. It provides transform and projection information to the `DecalRenderPass`. For more information see [How it works](https://github.com/Kink3d/kDecals/wiki/How-it-works).
 
-### Properties
+**Data** - Defines the **DecalData** to use for this decal. This defines how the decal will be rendered. For more information see the **DecalData** section below.
 
-**Definition** - Defines the **ScriptableDecal** to use for this Decal. This defines how the Decal will be rendered. For more information see the _**ScriptableDecal**_ section below.
+## DecalData
 
-### Tools
+![alt text](https://github.com/Kink3d/kDecals/wiki/Images/GettingStarted04.png?raw=true)
 
-**Move to nearest face** - This button will move the Decal to snap to the nearest surface. It will not affect the Decals rotation, scale or projection (although some DecalDefinitions will render differently based on distance to surface).
+_And example DecalData._
 
-**Orientate to nearest face** - This button will rotate the Decal to face the nearest surface and then update its projection to match. It will not move or scale the Decal.
+The **DecalData** defines a decal that you can then make instances of in the scene. It provides pooling, projection and rendering properties.
 
-**Snap to nearest face** - This button will move and rotate the Decal to snap to, and face the nearest surface and then update its projection to match. It will not scale the Decal.
+### Pooling Options
 
-## ScriptableDecal
+**Enabled** - When enabled, decals using this **DecalData** will use [kPooling](https://github.com/Kink3d/kPooling) to pool decal instances. When a decal is requested via the **DecalSystem**, it will be taken from this pool.
 
-![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted03.PNG?raw=true)
+**Instance Count** - When using decal pooling, this value is the maximum amount of decals that can be created using this **DecalData**. When this limit is reached, [kPooling](https://github.com/Kink3d/kPooling) will disable the oldest decal using this **DecalData** when a new one is requested, maintaining this limit.
 
-_And example ScriptableDecal._
+### Projection Options
 
-The **ScriptableDecal** defines a decal that you can then make instances of in the scene. It defines a shader and set of properties used when rendering Decals using this **ScriptableDecal**. It also provides pooling properties.
+**Depth** - Controls how far the decal projection extends in the local Z axis.
 
-### Common
+**Depth Falloff** - Controls the transparency falloff towards the **Depth** value. A value of 0 will have no falloff, while a value of 1 will linearly interpolate.
 
-**Definition** - Selects the **DecalDefinition** to use for this **ScriptableDecal**. This defines the shader and properties for this **ScriptableDecal**. You can choose between a range of supplied **DecalDefinitions** or create your own. For more information see [Writing custom DecalDefinitions](https://github.com/Kink3d/SimpleDecals/wiki/Writing-Custom-DecalDefinitions).
+**Axis** - Controls the maximum angle, in degrees, between the decal's direction and the surface angle to project the decal.
 
-### Pooling
+**Axis Falloff** - Controls the transparency falloff towards the **Axis** value. A value of 0 will have no falloff, while a value of 1 will linearly interpolate.
 
-**Max Instances** - When using decal pooling, this value will be the maximum amount of Decals that can be created using this **ScriptableDecal**. When this limit is reached, the **DecalPooler** will disable the oldest Decal using this **ScriptableDecal** when a new one is requested, maintaining this limit.
+**Layer Mask** - Controls which layers the decal is applied to.
 
-### Properties
+**Sorting Order** - Controls the order in which decals are sorted. Decals with higher values are drawn on top of ones with lower values.
 
-Properties are defined by the selected **DecalDefinition**. They can contain any number of textures, colors, floats and vectors. Values assigned to these properties are send to the Decal's shader to be used in rendering.
+### Material Options
+Materials options are controlled by the decal's **Material**. The **Material** is generated by default and can be editied via the **DecalData** inspector.
 
-## Decal pooling
-
-![alt text](https://github.com/Kink3d/kDecals/blob/master/Source/Images/GettingStarted04.PNG?raw=true)
-_And example of Decal pooling._
-
-Decal pooling is handled automatically when Decals are created at runtime with the `usePooling` parameter set to true. A **DecalPooler** will be created in the scene (if there is none already) and a **DecalPool** will be created of the **ScriptableDecal** type requested through the API. The number of Decal instances created within the pool will be equal to the **Max Instances** parameter on the **ScriptableDecal**. They will be disabled until an instance is requested by the API.
+For more information see [Shaders](https://github.com/Kink3d/kDecals/wiki/Shaders).
