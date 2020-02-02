@@ -1,7 +1,7 @@
 #### BACK > [Scripting API](https://github.com/Kink3d/kDecals/wiki/Scripting-API)
 ---
 
-Decal instance **Component**. See [Getting started](https://github.com/Kink3d/kPooling/wiki/Getting-Started) for more information.
+Decal instance **Component**. See [Getting started](https://github.com/Kink3d/kDecals/wiki/Getting-Started) for more information.
 
 ## Public Properties
 
